@@ -48,6 +48,7 @@ class Tache :
             print(i)
 
 
-taches = Tache("manger")
+taches = Tache("faire des exercices")
 
 taches.ajouter_tache()
+taches.afficher_les_taches()
